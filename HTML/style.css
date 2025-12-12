@@ -1,0 +1,75 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Heading styles */
+h1 {
+    color: #2c3e50;
+    text-align: center;
+}
+
+h2 {
+    color: #e74c3c;
+    margin-top: 30px;
+}
+
+/* Image styling */
+img {
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+/* Rating paragraph */
+.rating {
+    font-size: 18px;
+    color: #f39c12;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Review paragraph styling */
+.review {
+    text-align: justify;
+    margin-bottom: 30px;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+table, th, td {
+    border: 1px solid #2c3e50;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color:blanchedalmond;
+    color: white;
+}
+
+/* Link styling */
+a {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color:indigo;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: gray;
+}

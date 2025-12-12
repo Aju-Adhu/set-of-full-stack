@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1 id="myh1">DOM Manipulation</h1>
+   <button onclick="bgColorChange('red')">Red</button>
+   <button onclick="bgColorChange('blue')">Blue</button>
+   <hr>
+   <button onclick="reset()">Reset</button>
+   <script>
+    let h1=document.getElementById("myh1")
+
+    let bgColorChange=(newcolor)=>h1.style.color=newcolor
+   </script>
+</body>
+</html>

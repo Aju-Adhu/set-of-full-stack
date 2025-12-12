@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2> Login Form </h2>
+    <form action ="dummy.html">
+        <label>Full Name:</label> 
+        <input type="text" placeholder="Enter your name" required><br><br>
+
+        <label>Age:</label> 
+        <input type="number" placeholder="Enter your age" required><br><br>
+
+        <label>Date of Birth:</label> 
+        <input type="date" required><br><br>
+
+        <label>Gender:</label> 
+        <div class="inline-group">
+            <input type="radio" name="gender" value="Male" required> Male 
+            <input type="radio" name="gender" value="Female"> Female <br><br>
+        </div>
+
+        <label>Email:</label> 
+        <input type="email" placeholder="Enter your email" required><br><br>
+
+        <label>Phone Number:</label> 
+        <input type="text" placeholder="Enter phone number" required><br><br>
+
+        <label>Select Event(s):</label> 
+        <div class="event-options">
+            <input type="checkbox" name="event" value="AI Workshop"> AI Workshop <br>
+            <input type="checkbox" name="event" value="Coding Contest"> Coding Contest <br>
+            <input type="checkbox" name="event" value="Robotics Show"> Robotics Show <br>
+            <input type="checkbox" name="event" value="Tech Talk"> Tech Talk <br><br>
+        </div>
+
+        <label>Upload Your Photo:</label> 
+        <input type="file" accept="image/*" required> <br><br>
+
+        <label> 
+            <input type="checkbox" required>
+            I agree to the Terms & Conditions <br><br>
+        </label> 
+        <input type="submit" value="Register"> <br><br>
+    </form>
+  
+</body>
+</html>

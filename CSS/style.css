@@ -1,0 +1,23 @@
+/* Styling the parent */
+.parent {
+    width: 400px;
+    padding: 20px;
+    border: 2px solid #007BFF;
+    background-color: #E0F7FF;
+    text-align: center;
+}
+
+/* Styling all children inside parent */
+.parent .child {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #007BFF;
+    border-radius: 5px;
+    background-color: #ffffff;
+}
+
+/* Styling only the first child */
+.parent .child:first-child {
+    background-color: #FFD700; /* Gold color */
+    font-weight: bold;
+}

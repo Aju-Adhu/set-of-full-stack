@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ponani King5 CR Highway — Project Summary</title>
+  <style>
+    :root{
+      --bg:#0f172a; --card:#0b1220; --accent:#06b6d4; --muted:#94a3b8;
+      --glass: rgba(255,255,255,0.03);
+      --radius: 12px;
+      --gap: 1rem;
+    }
+    *{box-sizing: border-box}
+    body{
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      margin:0; padding:2rem;
+      background: linear-gradient(180deg,#071025 0%, #071632 60%);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+    }
+    .wrap{
+      max-width:1000px; margin:0 auto; display:grid; grid-template-columns: 1fr 360px; gap:1.25rem;
+      align-items:start;
+    }
+    header{grid-column: 1 / -1; display:flex; gap:1rem; align-items:center; margin-bottom:.5rem}
+    header h1{font-size:1.45rem; margin:0}
+    header p{margin:0;color:var(--muted)}
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius); padding:1.25rem; box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+    .lead{color:var(--muted); margin-top:.4rem; font-size:.95rem}
+    .attribute{display:flex; gap:.75rem; padding:.75rem; border-radius:10px; margin-bottom:.5rem; background:linear-gradient(90deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00)); border:1px solid rgba(255,255,255,0.02)}
+    .attr-title{min-width:140px; font-weight:700; color:var(--accent)}
+    .attr-desc{flex:1; color:#dbeafe}
+    .controls{display:flex; gap:.5rem; margin-top:1rem; flex-wrap:wrap}
+    button{
+      background:var(--glass); color:var(--accent); border:1px solid rgba(6,182,212,0.15); padding:.5rem .75rem; border-radius:10px;
+      cursor:pointer; font-weight:600; transition:transform .12s ease, box-shadow .12s ease;
+    }
+    button:hover{transform:translateY(-3px); box-shadow: 0 6px 20px rgba(6,182,212,0.06)}
+    button.primary{background:linear-gradient(90deg,#06b6d4, #0891b2); color:#041025; border:none}
+    .sidebar .card{position:sticky; top:2rem}
+    .meta{display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.75rem}
+    .chip{background:rgba(255,255,255,0.02); padding:.35rem .6rem; border-radius:999px; color:var(--muted); font-weight:600; border:1px solid rgba(255,255,255,0.02)}
+    .map-placeholder{
+      height:200px; border-radius:10px; background:
+      linear-gradient(180deg, rgba(6,182,212,0.06), rgba(8,145,178,0.03));
+      display:flex; align-items:center; justify-content:center; color:var(--accent); font-weight:700; letter-spacing:.6px;
+      border:1px dashed rgba(6,182,212,0.12);
+    }
+    .hidden{display:none}
+    .small{font-size:.9rem;color:var(--muted)}
+    footer{grid-column:1/-1; margin-top:1rem; color:var(--muted); font-size:.85rem; text-align:center}
+    /* responsive */
+    @media (max-width:920px){
+      .wrap{grid-template-columns: 1fr; padding-bottom: 2rem}
+      .sidebar{order:-1}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="card">
+      <div>
+        <h1>Ponani King5 CR Highway</h1>
+        <p class="lead">A creative project brief — imagine a resilient coastal ring road that connects communities, spurs green growth, and embodies smart safety.</p>
+      </div>
+      <div style="margin-left:auto; text-align:right;">
+        <div class="small">Project status: <strong style="color:#a7f3d0">Concept • Community Review</strong></div>
+        <div class="small">Updated: <strong>Dec 12, 2025</strong></div>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="card" id="mainCard" aria-live="polite">
+      <h2 style="margin-top:0">Project overview</h2>
+      <p class="small" id="overviewText">
+        The <strong>Ponani King5 CR Highway</strong> is a proposed coastal ring (CR) corridor that stitches together the Ponani region with an efficient, safe, and climate-resilient highway. It prioritizes local livelihoods, ecology-first engineering, and next-gen monitoring.
+      </p>
+
+      <div style="height:8px"></div>
+
+      <!-- Attributes: each attribute block can be toggled -->
+      <section id="attributes">
+        <!-- Attribute 1 -->
+        <div class="attribute" id="attr-route">
+          <div class="attr-title">Route & Scope</div>
+          <div class="attr-desc">
+            <strong>What:</strong> 58 km coastal ring connecting Ponani, King5 town, and nearby villages.<br>
+            <strong>Why:</strong> Reduces travel time, opens markets for fishers & farmers, and creates emergency detour routes during monsoon surges.
+          </div>
+        </div>
+
+        <div class="attribute" id="attr-structure">
+          <div class="attr-title">Design & Lanes</div>
+          <div class="attr-desc">
+            Dual carriageway with dedicated bus/bike lanes, elevated sections where wetlands exist, and safe pedestrian crossings — designed for multimodal mobility and future electrification.
+          </div>
+        </div>
+
+        <div class="attribute" id="attr-safety">
+          <div class="attr-title">Safety & Smart Systems</div>
+          <div class="attr-desc">
+            Embedded sensors for real-time flood detection, solar-powered LED beacons, intelligent speed advisory at curves, and roadside emergency pods — reducing accidents and response times.
+          </div>
+        </div>
+
+        <div class="attribute" id="attr-environment">
+          <div class="attr-title">Environment & Ecology</div>
+          <div class="attr-desc">
+            Mangrove buffer restoration, wildlife underpasses for local fauna, permeable shoulders to reduce runoff, and reuse of excavated material for shoreline reinforcement — nature-first engineering.
+          </div>
+        </div>
+
+        <div class="attribute" id="attr-economy">
+          <div class="attr-title">Economic Impact</div>
+          <div class="attr-desc">
+            Stimulates local micro-enterprises, reduces logistics cost for perishable goods, and attracts low-impact tourism. Designed to maximize local hiring during construction and maintenance.
+          </div>
+        </div>
+
+        <div class="attribute" id="attr-maintain">
+          <div class="attr-title">Maintenance & Governance</div>
+          <div class="attr-desc">
+            Public-Private partnership with a community oversight board, modular maintenance contracts, and open-data dashboards for budgets and traffic statistics.
+          </div>
+        </div>
+
+        <div class="attribute" id="attr-timeline">
+          <div class="attr-title">Timeline & Phasing</div>
+          <div class="attr-desc">
+            Phase 1 (0–12 months): feasibility & community consultations. Phase 2 (12–36 months): prioritized construction of resilient segments. Phase 3: monitoring, optimization, and scaling.
+          </div>
+        </div>
+
+        <div class="attribute" id="attr-innovation">
+          <div class="attr-title">Innovation</div>
+          <div class="attr-desc">
+            Trial of low-carbon concrete mixes, roadside microgrids for lighting and sensors, and an AI-based traffic-health monitoring pilot that predicts congestion and weather impacts.
+          </div>
+        </div>
+      </section>
+
+      <div class="controls" role="group" aria-label="Project controls">
+        <button onclick="toggleAllDetails()">Toggle details</button>
+        <button onclick="highlightBenefits()">Highlight benefits</button>
+        <button class="primary" onclick="downloadSummary()">Download summary</button>
+        <button onclick="showContact()">Contact team</button>
+      </div>
+
+      <div id="benefits" class="card hidden" style="margin-top:1rem">
+        <h3 style="margin:0 0 .5rem 0">Key benefits — quick glance</h3>
+        <ul>
+          <li>Faster travel & better market access for producers</li>
+          <li>Lower flood risk on key stretches thanks to adaptive design</li>
+          <li>Green jobs: mangrove restoration & maintenance crews</li>
+          <li>Smart safety: reduced accident & emergency response time</li>
+        </ul>
+      </div>
+
+      <div id="contactCard" class="card hidden" style="margin-top:1rem">
+        <h3 style="margin:0 0 .5rem 0">Contact the project team</h3>
+        <p class="small">Email: <a href="mailto:ponani-project@imaginary.org" style="color:var(--accent)">ponani-project@imaginary.org</a></p>
+        <p class="small">Phone: <strong>+91 99999 55555</strong></p>
+        <p class="small">Community review meetings every 2nd Saturday — join us!</p>
+        <button onclick="hideContact()">Close</button>
+      </div>
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar card">
+      <div style="display:flex; gap:.75rem; align-items:center;">
+        <div style="width:64px; height:64px; border-radius:10px; background:linear-gradient(180deg,#07243a,#063349); display:flex; align-items:center; justify-content:center; font-weight:800; color:var(--accent)">K5</div>
+        <div>
+          <div style="font-weight:700">Ponani — King5 CR Highway</div>
+          <div class="small">Community • Resilience • Smart</div>
+        </div>
+      </div>
+
+      <div class="meta" aria-hidden="false">
+        <div class="chip">Length: 58 km</div>
+        <div class="chip">Phases: 3</div>
+        <div class="chip">Lanes: 2×2 + BRT</div>
+      </div>
+
+      <div style="height:10px"></div>
+
+      <div class="map-placeholder" id="mapBox" role="img" aria-label="Map placeholder">
+        MAP • (toggle)
+      </div>
+
+      <div style="height:10px"></div>
+
+      <div class="small">Quick actions</div>
+      <div class="controls" style="margin-top:.5rem">
+        <button onclick="toggleMap()">Toggle Map</button>
+        <button onclick="scrollToSection('attributes')">View Attributes</button>
+        <button onclick="scrollToSection('mainCard')">Back to top</button>
+      </div>
+
+      <div style="height:12px"></div>
+
+      <div class="small">Status</div>
+      <div class="chip" style="margin-top:.5rem">Community review — ongoing</div>
+    </aside>
+
+    <footer>
+      Built with ❤️ — creative brief for discussion. Use the buttons above to explore, download a summary, or contact the team.
+    </footer>
+  </div>
+
+  <script>
+    // Toggle all attribute descriptions
+    let expanded = true;
+    function toggleAllDetails(){
+      expanded = !expanded;
+      const attrs = document.querySelectorAll('#attributes .attribute');
+      attrs.forEach(el => {
+        el.style.display = expanded ? 'flex' : 'none';
+      });
+      // Show/hide benefits too
+      document.getElementById('benefits').classList.toggle('hidden', !expanded);
+      // Update button text (optional)
+      event && event.currentTarget && (event.currentTarget.textContent = expanded ? 'Collapse details' : 'Expand details');
+    }
+
+    // Highlight benefits card
+    function highlightBenefits(){
+      const b = document.getElementById('benefits');
+      b.classList.remove('hidden');
+      b.style.boxShadow = '0 12px 36px rgba(6,182,212,0.08)';
+      setTimeout(()=> b.style.boxShadow = '', 1400);
+      b.scrollIntoView({behavior:'smooth', block:'center'});
+    }
+
+    // Download a one-page summary as plain text (client-side)
+    function downloadSummary(){
+      const title = 'Ponani King5 CR Highway — Project Summary';
+      const summary = [
+        title,
+        '---',
+        'Length: 58 km',
+        'Phases: 3 (Feasibility; Construction; Monitoring)',
+        'Key features: Dual carriageway, bus & bike lanes, elevated wetland sections, mangrove restoration, smart flood sensors.',
+        'Benefits: Faster market access, green jobs, reduced flood risk, improved safety.',
+        '',
+        'Contact: ponani-project@imaginary.org',
+        'Generated on: ' + new Date().toLocaleString()
+      ].join('\\n');
+      const blob = new Blob([summary], {type:'text/plain;charset=utf-8'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'ponani-king5-cr-highway-summary.txt';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    // Contact card show/hide
+    function showContact(){
+      document.getElementById('contactCard').classList.remove('hidden');
+      document.getElementById('contactCard').scrollIntoView({behavior:'smooth'});
+    }
+    function hideContact(){
+      document.getElementById('contactCard').classList.add('hidden');
+    }
+
+    // Toggle map placeholder appearance
+    let mapOpen = false;
+    function toggleMap(){
+      mapOpen = !mapOpen;
+      const mapBox = document.getElementById('mapBox');
+      if(mapOpen){
+        mapBox.textContent = 'MAP: Ponani — King5 route (simulated)';
+        mapBox.style.background = 'linear-gradient(180deg, rgba(6,182,212,0.12), rgba(8,145,178,0.06))';
+      } else {
+        mapBox.textContent = 'MAP • (toggle)';
+        mapBox.style.background = '';
+      }
+      mapBox.animate([{opacity:0.85, transform:'scale(.995)'},{opacity:1, transform:'scale(1)'}], {duration:300, easing:'ease-out'});
+    }
+
+    // scroll helper
+    function scrollToSection(id){
+      const el = document.getElementById(id);
+      if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+
+    // Highlight benefits for keyboard users
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 'b') highlightBenefits();
+      if(e.key === 'm') toggleMap();
+    });
+
+    // initial state: keep attributes visible
+    (function init(){ toggleAllDetails(); toggleAllDetails(); })();
+  </script>
+</body>
+</html>
