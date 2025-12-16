@@ -1,0 +1,9 @@
+L1=[]
+L2=list()
+print(L1,L2)
+L3=[4,5,6,7,9]
+L4=["ABC","EFG"]
+L5=[5,8,9,"X",True]
+print(L3)
+print(L4)
+print(L5)
